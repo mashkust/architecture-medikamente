@@ -1,0 +1,37 @@
+<mxfile host="65bd71144e">
+    <diagram id="asIs03" name="3. Просмотр журнала врачом (As-Is)">
+        <mxGraphModel dx="2863" dy="1192" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Y45lNZpYbaHPBCTn2yCG-1" parent="1" style="whiteSpace=wrap;html=1;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="500" width="1080" x="-10" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="title" parent="1" style="text;html=1;fontSize=15;fontStyle=1;align=left;" value="3. Просмотр и редактирование журнала врачом (As-Is)" vertex="1">
+                    <mxGeometry height="30" width="700" x="40" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_doctor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="Врач" vertex="1">
+                    <mxGeometry height="60" width="140" x="60" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" value="Просмотр&#xa;журнала и медкарт" vertex="1">
+                    <mxGeometry height="130" width="200" x="330" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_journal" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#000000;fontSize=12;" value="Журнал.xlsx&#xa;(общий диск)" vertex="1">
+                    <mxGeometry height="70" width="240" x="800" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_cards" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#000000;fontSize=12;" value="Медкарта&#xa;(сканы, общий диск)" vertex="1">
+                    <mxGeometry height="70" width="240" x="800" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="e_doctor" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeColor=#404040;endFill=1;" target="p3" value="запрос доступа">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="p3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeColor=#404040;endFill=1;" target="s_journal" value="чтение/запись журнала">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="p3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeColor=#404040;endFill=1;" target="s_cards" value="чтение карт всех пациентов">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
